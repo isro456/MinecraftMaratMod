@@ -16,10 +16,37 @@ out
 # gradle
 build
 .gradle
+.gradle-user
+.tmp
+tmp
 
 # other
 eclipse
 run
+run-data
+logs
 
 # Files from Forge MDK
 forge*changelog.txt
+
+# OS / misc
+*.log
+*.zip
+*.exe
+*.bin
+*.trim
+*.docx
+_write_test.txt
+_can_write.exe
+_media.jar
+_navigator.jar
+_socials.jar
+_wada.jar
+_zstd1*.jar
+_gama.addon.*
+_addons*.bin
+
+# Local scripts/tests
+ahk_test/
+cristalix-mod/
+toggle_sprint_gui.*

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "maratmod:ore_magrur",
+    "maratmod:ore_magrur_large",
+    "maratmod:ore_magrur_buried"
+  ],
+  "step": "underground_ores"
+}
