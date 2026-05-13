@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    " # ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "maratmod:magrur"
+    }
+  },
+  "result": {
+    "item": "maratmod:sapphire_block"
+  }
+}

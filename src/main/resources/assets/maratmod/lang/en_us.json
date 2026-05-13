@@ -1,0 +1,23 @@
+﻿{
+  "item.maratmod.magrur": "Magrur",
+  "item.maratmod.raw_sapphire": "Raw Magrur",
+  "block.maratmod.sapphire_block": "Block of Magrur",
+
+  "block.maratmod.sapphire_ore": "Magrur Ore",
+  "block.maratmod.deepslate_sapphire_ore": "Deepslate Magrur Ore",
+  "block.maratmod.end_stone_sapphire_ore": "Endstone Magrur Ore",
+  "block.maratmod.nether_sapphire_ore": "Nether Magrur Ore",
+  "item.maratmod.ecpochmak": "Ecpochmak",
+  "item.maratmod.chak_chak": "Chak-Chak",
+  "item.maratmod.magrur_sword": "Magrur Sword",
+  "item.maratmod.magrur_pickaxe": "Magrur Pickaxe",
+  "item.maratmod.magrur_helmet": "Magrur Helmet",
+  "item.maratmod.magrur_chestplate": "Magrur Chestplate",
+  "item.maratmod.magrur_leggings": "Magrur Leggings",
+  "item.maratmod.magrur_boots": "Magrur Boots",
+  "item.maratmod.marat_spawn_egg": "Marat Spawn Egg",
+  "item.maratmod.zhelz_tp": "Zhelz TP",
+  "entity.maratmod.marat": "Marat",
+
+  "creativetab.tutorial_tab" : "Marat mod"
+}

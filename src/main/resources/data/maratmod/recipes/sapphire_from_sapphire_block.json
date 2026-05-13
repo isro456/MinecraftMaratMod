@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "maratmod:sapphire_block"
+    }
+  ],
+  "result": {
+    "item": "maratmod:magrur",
+    "count": 5
+  }
+}
